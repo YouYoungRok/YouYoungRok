@@ -1,46 +1,45 @@
 <h1 align="center">Hi, I'm 유영록 (YouYoungRok) 👋</h1>
 
 <p align="center">
-  <b>On-Device AI · 모바일 시스템 자원 관리에 관심 있는 컴퓨터공학도</b>
+  <b>AI를 실제 기기에 붙이는 일에 관심 있는 개발자</b>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white" />
   <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
 
 ---
 
-### 🙋 About Me
+### 🔎 관심 분야
 
-- 중앙대학교 미래교육원 컴퓨터공학과 (2022 입학, 2027.02 졸업 예정)
-- 정보처리산업기사 취득 (2024.09)
-- 관심 분야: On-Device AI, 모바일 운영체제의 메모리·전력 관리, Edge AI를 위한 경량 추론
-- 최근에는 딥러닝 프레임워크에 기대지 않고 NumPy만으로 LSTM을 직접 구현해보며, 논문에 나온 알고리즘을 처음부터 끝까지 재현하는 데 관심을 두고 있습니다.
+- **On-Device AI / Edge AI** — 작은 기기에서 돌아가는 가벼운 추론
+- **모바일 시스템 자원 관리** — 예측으로 메모리·전력을 아끼는 방법
+- **센서 데이터 기반 고장·이상 감지** — 고장을 미리 알려주는 기기
 
-### 🔭 Featured Projects — 논문 재구현
+### 🌱 지금 만들고 있는 것
 
-모바일 OS의 자원 관리(메모리/전력)를 딥러닝으로 최적화하는 논문 두 편을,
-프레임워크 없이 NumPy로 직접 구현하고 정확성을 gradient check로 검증한
-프로젝트들입니다.
+**음식물 쓰레기를 퇴비로 만드는 기기 + 고장·이상 알림** (1인 개발, 설계·자료조사 단계)
 
-| 프로젝트 | 원 논문 | 핵심 |
-|---|---|---|
-| [m2arp-relaunch-distance](https://github.com/YouYoungRok/m2arp-relaunch-distance) | Lee & Park, "An Efficient Memory Management for Mobile OS Based on Prediction of Relaunch Distance", CSSE 2023 | 앱이 다시 실행될 때까지의 거리를 LSTM으로 예측해 백그라운드 앱 종료(LRU) 정책을 개선 |
-| [neuro-governor-lstm](https://github.com/YouYoungRok/neuro-governor-lstm) | Lee, Nam & Park, "Energy-Efficient Control of Mobile Processors Based on LSTM", IEEE Access 2019 | 프로세서 사용량을 LSTM으로 미리 예측해, 반응형 거버너보다 적은 전력으로 CPU 주파수를 제어 |
+- 음식물을 말린 뒤 발효시켜 퇴비로 만드는 기기를 설계하고 있습니다.
+- 목표는 "사용자는 버리기만 하면 끝"인 기기입니다.
+- 열·물질수지 계산, 가상 기기 시뮬레이션, 규칙 기반 고장 감지를 Python으로 작성하고 있습니다. 실물 시제품은 아직 없습니다.
+- 기구 설계(CAD), 전장·제어, 발효 공정 조건까지 함께 다룹니다.
 
-두 프로젝트 모두:
-- NumPy만으로 LSTM 순전파·역전파(BPTT)를 직접 구현 — 수치미분 대비 gradient check로 정확성 검증
-- 논문이 실제로 쓴 데이터셋/기기에 접근할 수 없어 합성 데이터로 대체 — README에 원 논문과의 차이점을 표로 투명하게 공개
-- 정확성 검증 테스트, 결과 재현 스크립트, 그래프까지 포함
+### 🔭 프로젝트
 
-### 🛠 Tools
+| 프로젝트 | 내용 |
+|---|---|
+| [neuro-governor-lstm](https://github.com/YouYoungRok/neuro-governor-lstm) | CPU 사용량을 LSTM으로 예측해 주파수를 정하는 전력 관리 논문(IEEE Access 2019)을 NumPy만으로 재구현 |
+| [m2arp-relaunch-distance](https://github.com/YouYoungRok/m2arp-relaunch-distance) | 앱의 재실행 거리를 예측해 종료할 앱을 고르는 메모리 관리 논문(CSSE 2023)을 NumPy만으로 재구현 |
+| [AI-Health-Recommendation-Flutter](https://github.com/YouYoungRok/AI-Health-Recommendation-Flutter) | Flutter + FastAPI + TensorFlow로 만든 식단·운동 추천 앱 프로토타입 |
 
-VS Code · Android Studio
+논문 재구현 두 건은 원 데이터 대신 합성 데이터를 썼고, 논문과 다른 점은 각 저장소 README에 적었습니다.
 
 ---
 
